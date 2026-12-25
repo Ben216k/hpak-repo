@@ -1,6 +1,6 @@
 {
   "name": "akira-ounce",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "Akira",
   "author": "xlanor, streetpea, kkwong, the chiaki-ng project",
   "description": "PS4 and PS5 Remote Play for the Switch 2.",
@@ -10,8 +10,8 @@
   "url": "https://github.com/chiaki-ng/akira-ounce",
   "source": "https://github.com/chiaki-ng/akira-ounce/releases/latest/download/akira.nro",
   "file": "akira.nro",
-  "updated": "23/12/2026 10:49",
-  "changelog": "## What's Changed\r\n* remove cloud streaming dead code by @xlanor in https://github.com/chiaki-ng/akira/commit/de72d52c\r\n* align to core and refactor raii around shared resources by @xlanor in https://github.com/chiaki-ng/akira/commit/d71dbd94\r\n* fix raii within akira and reuse core for secrets, crypto and errors by @xlanor in https://github.com/chiaki-ng/akira/commit/51d28d3b\r\n* keep pairings, configs and stream state consistent and bump core by @xlanor in https://github.com/chiaki-ng/akira/commit/540badb4\r\n* bump arisa fixes by @xlanor in https://github.com/chiaki-ng/akira/commit/4547b73c\r\n* version: ship as akira 1.1.0 by @xlanor in https://github.com/chiaki-ng/akira/commit/29e99c8a\r\n* ci: link the switch 2 releases page instead of the latest by @xlanor in https://github.com/chiaki-ng/akira/commit/d4cbfb4a\r\n* rumble: smoothen rumble by @xlanor in https://github.com/chiaki-ng/akira/commit/a8eb1058\r\n* build: link the upnp gateway provider into the core by @xlanor in https://github.com/chiaki-ng/akira/commit/d007e5d3\r\n* settings: add an opt-in upnp toggle for internet play by @xlanor in https://github.com/chiaki-ng/akira/commit/bccab413\r\n* strings: label the upnp toggle by @xlanor in https://github.com/chiaki-ng/akira/commit/cdbd5dcd\r\n* settings: move holepunch settings to the network page by @xlanor in https://github.com/chiaki-ng/akira/commit/8628110d\r\n* core: bump to connect the push socket plainly and map ports on request by @xlanor in https://github.com/chiaki-ng/akira/commit/7830555a\r\n* docs: refresh docs for v1.x by @xlanor in https://github.com/chiaki-ng/akira/commit/a11910a8\r\n* docs: add the legacy profile guide and manual entry walkthrough by @xlanor in https://github.com/chiaki-ng/akira/commit/4fc8d528\r\n* home: show profile id in the top right by @xlanor in https://github.com/chiaki-ng/akira/commit/f39fddca\r\n* consoles: let a profile ignore discovered consoles by @xlanor in https://github.com/chiaki-ng/akira/commit/d58cd361\r\n* consoles: keep manual consoles with the profile that added them by @xlanor in https://github.com/chiaki-ng/akira/commit/43bade36\r\n\r\n**Full Changelog**: https://github.com/chiaki-ng/akira/compare/v1.0.9...v1.1.0",
+  "updated": "25/12/2026 10:56",
+  "changelog": "**Full Changelog**: https://github.com/chiaki-ng/akira/compare/v1.1.0...v1.2.0\r\n\r\nWith thanks to victor.gbr who sat down with me to debug this instead of making youtube videos and complaining that things don't work,\r\n\r\nRe-enabled the Senkusha tests on Internet connections, as arbitrarily setting a default MTU messes things up when the PS5 sends video packets that are too big for the connection as they end up getting dropped, primary symptom being that there is no picture",
   "dependencies": {},
   "userDeletion": [
     "sdmc:/switch/akira"
