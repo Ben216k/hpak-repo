@@ -1,0 +1,18 @@
+{
+  "name": "nfshp2-switch2",
+  "version": "2.0",
+  "title": "Need for Speed: Hot Pursuit 2 (Switch 2)",
+  "author": "HDErick",
+  "description": "Native PlayStation 2 engine port for Nintendo Switch 2 with Drako3D rendering.",
+  "details": "Nintendo Switch 2 build of Need for Speed: Hot Pursuit 2, ported by HDErick.\n\nNative Drako3D rendering at 1920x1080 in handheld and docked modes. Default 60 FPS cap; 120 FPS and Uncapped options use reduced scene detail. Actual performance depends on the track.\n\nRequires your own unmodified PS2 PAL version 1.00 (SLES-50731) game data. Place ZDIR.BIN and ZZDATA.BIN beside NFSHP2-Switch2.nro in sdmc:/switch/NFSHP2-Switch2/. Game data is not included.\n\nWeb installer: https://HDErick.github.io/NFSHP2_Switch_Port/\nSource: https://github.com/HDErick/NFSHP2_Switch_Port\n\nLaunch in full application mode. Existing saves and config are retained.",
+  "license": "GPLv3",
+  "changelog": "2.0: Native Drako3D renderer; 1080p handheld and docked output; 60 FPS default with optional 120 FPS or Uncapped presentation; renderer stability, scene submission and road-highlight fixes.",
+  "category": "Games",
+  "url": "https://github.com/HDErick/NFSHP2_Switch_Port",
+  "source": "https://github.com/HDErick/NFSHP2_Switch_Port/releases/latest/download/NFSHP2-Switch2.nro",
+  "file": "NFSHP2-Switch2.nro",
+  "path": "sdmc:/switch/NFSHP2-Switch2/",
+  "updated": "24/12/2026 03:03",
+  "userDeletion": [],
+  "requiredDeletion": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "bo2requiem-switch2",
+  "version": "0.5.2",
+  "title": "Black Ops II Requiem",
+  "author": "HDErick",
+  "description": "Call of Duty: Black Ops II (Steam) port for Switch 2: multiplayer and zombies. Requires your own PC game files.",
+  "details": "Copy your Black Ops II (Steam) PC game files (zone/, sound/, ...) to sdmc:/switch/t6gameSW2/, then start t6gameSW2 from hbmenu.\n\nThe BO2 Requiem Compressor (hderick.github.io/BO2-Requiem-NX) can make the game files smaller first.\n\nCampaign is not playable yet.",
+  "license": "GPLv3",
+  "changelog": "0.5.2: Fixed Switch 2 crashes",
+  "category": "Games",
+  "url": "https://github.com/HDErick/BO2-Requiem-NX",
+  "source": "https://github.com/HDErick/BO2-Requiem-NX/releases/latest/download/bo2requiem-Switch2.zip",
+  "file": "bo2requiem-Switch2.zip",
+  "updated": "28/12/2026 01:00",
+  "userDeletion": [
+    "sdmc:/switch/t6gameSW2/"
+  ],
+  "requiredDeletion": []
+}

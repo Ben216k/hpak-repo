@@ -1,0 +1,19 @@
+{
+  "name": "fo4ounce",
+  "version": "1.1",
+  "title": "Fallout 4 (native port)",
+  "author": "Bugel",
+  "description": "Fallout 4 running natively on Switch 2 (needs your own PC copy of the game, version 1.10.163).",
+  "details": "Fallout 4 running natively on the Nintendo Switch 2. The game's code is compiled for ARM64 from the community decompilation: no emulator. Direct3D 11 runs through DXVK on Vulkan.\n\nYou need your own PC copy of Fallout 4, version 1.10.163, with an exe that isn't encrypted. This package contains no game files.\n\nAfter installing, copy these from your PC game folder to sdmc:/switch/fo4/:\n - Fallout4.exe\n - Fallout4_Default.ini, Fallout4.ccc, Low.ini, Medium.ini, High.ini, Ultra.ini\n - the whole Data folder (about 35 GB)\n\nStart hbmenu by holding R while starting a game: from the album there is too little memory.\n\nOptional settings: sdmc:/switch/fo4/fo4_options.txt (from the release page).\nSaves are in sdmc:/switch/fo4/user/Documents/My Games/Fallout4/Saves.\n\nUninstalling removes the app. It then asks whether to remove its data too: that deletes the whole sdmc:/switch/fo4/ folder, including your saves and the game files you copied (keep them if you want to reinstall).",
+  "license": "GPLv3",
+  "changelog": "1.1: experimental memory overclocking (off unless you turn it on in fo4_options.txt).\n1.0: first release.",
+  "category": "Games",
+  "url": "https://github.com/Bugel/fo4Ounce",
+  "source": "https://github.com/Bugel/fo4Ounce/releases/latest/download/fo4.nro",
+  "file": "fo4.nro",
+  "updated": "29/12/2026 00:17",
+  "userDeletion": [
+    "sdmc:/switch/fo4/"
+  ],
+  "requiredDeletion": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "aw-nx2",
+  "version": "0.3.5",
+  "title": "Call of Duty: Advanced Warfare",
+  "author": "yassinsolim and HDErick",
+  "description": "Launcher for the native Switch 2 recompilation of Call of Duty: Advanced Warfare (Xbox 360).",
+  "details": "aw-nx2 is an unofficial static recompilation of the Xbox 360 version of Call of Duty: Advanced Warfare, running natively on a Switch 2 with kaiHEN. It covers the campaign, multiplayer with title update 17, and Exo Zombies.\n\nNo game code or data is included. This package is the launcher: you build the game programs (aw.nro, awmp.nro, awmp17.nro) on a PC from your own discs, and copy them to sdmc:/aw-nx2/bin/ with your game files in sdmc:/aw-nx2/game/ and your title update and packs in sdmc:/aw-nx2/dlc/. The steps are in README-switch2.md at https://github.com/HDErick/aw-nx2\n\nFeatures:\n - 1280x720 rendering, 3D scene included, upscaled to 1080p with FSR 1\n - Optional 1080p mode, drawn at 2560x1440 and shown at 1920x1080\n - Optional FXAA and a frame rate counter\n - Switch button layout in play\n\nTo play: start kaiHEN, open a game while holding R and choose Call of Duty: Advanced Warfare in the Homebrew Menu.\n\nRemoving this package can also remove sdmc:/aw-nx2/, which holds your game files, saves and settings. Choose Keep data to keep them.\n\nNot affiliated with Activision, Sledgehammer Games or Nintendo.",
+  "license": "GPLv3",
+  "changelog": "0.3.5: Based on upstream aw-nx 0.3.5, with its performance improvements. The 3D scene is drawn at the full 1280x720 instead of 1024x600, and FSR 1 upscales the picture to 1080p. Both are on by default; the launcher's new Upscaling setting turns FSR 1 off.\n0.3.0: First Switch 2 build.",
+  "category": "Games",
+  "url": "https://github.com/HDErick/aw-nx2",
+  "source": "https://github.com/HDErick/aw-nx2/releases/latest/download/aw-nx2.nro",
+  "file": "aw-nx2.nro",
+  "updated": "24/12/2026 03:08",
+  "userDeletion": [
+    "sdmc:/aw-nx2/",
+    "sdmc:/switch/aw-nx2/"
+  ],
+  "requiredDeletion": []
+}
